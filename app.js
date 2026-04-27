@@ -191,7 +191,7 @@ difficultySelect.addEventListener("click", function (event) {
 });
 
 // event listener for mode selection
-
+modeSelect.addEventListener("click", function (event) {
   changeCurrentModeStyle(event);
   if (event.target.nodeName === "BUTTON")
     currentMode = event.target.textContent.toLowerCase();
