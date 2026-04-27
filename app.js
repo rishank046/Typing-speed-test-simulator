@@ -22,25 +22,31 @@ let timeInterval;
 updatePassage();
 
 // test emulator that haldles all the things happening here
-function passageTestEmulator() {
+function passageTestEmulator(isPassageMode) {
   index = 0;
   incorrectChars = 0;
   
-  userInput.removeEventListener("input", handleTestVisuals);
-  userInput.addEventListener("input", handleTestVisuals);
-  
-  testStartTimeStamp = performance.now();
-  timeInterval = setInterval(function(){
-    let time = performance.now() - testStartTimeStamp;
-    time = time / (1000 * 60);
-    console.log(time);
+  if(isPassageMode){
     
-    const [wpm , accuracy] = calculateTestResults(time);
-    scoreBoardUpdate(wpm , time , accuracy);
-    if(index === passage.length){
-      endTest(time);
-    }
-  },1000)
+  }
+  else{
+     userInput.removeEventListener("input", handleTestVisuals);
+     userInput.addEventListener("input", handleTestVisuals);
+  
+     testStartTimeStamp = performance.now();
+     timeInterval = setInterval(function(){
+     let time = performance.now() - testStartTimeStamp;
+     time = time / (1000 * 60);
+     console.log(time);
+    
+     const [wpm , accuracy] = calculateTestResults(time);
+     scoreBoardUpdate(wpm , time , accuracy);
+     if(index === passage.length){
+        endTest(time);
+     }
+   },1000)
+  }
+ 
 }
 
 // function to update score board values WPM , Time and Accuracy
@@ -185,7 +191,7 @@ difficultySelect.addEventListener("click", function (event) {
 });
 
 // event listener for mode selection
-modeSelect.addEventListener("click", function (event) {
+
   changeCurrentModeStyle(event);
   if (event.target.nodeName === "BUTTON")
     currentMode = event.target.textContent.toLowerCase();
