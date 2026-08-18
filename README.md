@@ -23,7 +23,8 @@ A simple and responsive **Typing Test Simulator** built using **HTML, CSS, and J
 - **JavaScript (ES6)** – Functionality
 
 ---
-
+## Live Link
+https://typing-speed-test-simulator.onrender.com/
 ---
 
 ## 🚀 Getting Started
