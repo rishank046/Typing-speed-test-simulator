@@ -24,24 +24,6 @@ A simple and responsive **Typing Test Simulator** built using **HTML, CSS, and J
 
 ---
 
-## 📂 Project Structure
-
-```text
-typing-test-simulator/
-│
-├── assets/                     # Images, icons, and other static files
-├── design/                     # Design resources
-├── .gitignore
-├── README-template.md
-├── app.js                      # Main application logic
-├── data.json                   # Typing test data
-├── index.html                  # Main HTML file
-├── preview.jpg                 # Project preview image
-├── style-guide.md              # Design guidelines
-├── timedTest.js                # Timer functionality
-└── typing-speed-test-figma.zip # Figma design file
-```
-
 ---
 
 ## 🚀 Getting Started
@@ -66,11 +48,9 @@ Simply open **index.html** in your preferred web browser.
 
 ## 📸 Preview
 
-> Add your project screenshot here.
 
-```md
-![Typing Test Preview](preview.jpg)
-```
+<img width="1920" height="976" alt="image" src="https://github.com/user-attachments/assets/a0b369ca-5b90-410a-938d-1293a02595bd" />
+
 
 ---
 
